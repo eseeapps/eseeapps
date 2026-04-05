@@ -1,4 +1,4 @@
-## Hi there 👋
+## Privacy Policy for ESEE Apps
 
 <!--
 **eseeapps/eseeapps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+This app does not collect, store, or transmit any personal data. All information remains solely on your device and is never shared over the internet.
